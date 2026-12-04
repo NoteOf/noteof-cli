@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/NoteOf/sdk-go v0.3.0
-	github.com/charmbracelet/glamour v1.0.0
+	github.com/charmbracelet/glamour v1.0.1
 	github.com/donatj/appsettings v0.6.1
 	github.com/google/subcommands v1.2.0
 	github.com/mattn/go-isatty v0.0.24
